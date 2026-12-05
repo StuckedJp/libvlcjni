@@ -58,7 +58,7 @@ apply_patches()
     done
 }
 
-VLC_TESTED_HASH=178fcb4bb548b273f1781dddf922f6505266f9e5
+VLC_TESTED_HASH=8057023e1709be5688ad9f1c33df193ece9fdb49
 VLC_REPOSITORY=git@github.com:StuckedJp/vlc.git
 VLC_BRANCH=3.0.x
 
